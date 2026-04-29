@@ -1,0 +1,2 @@
+# AI-Driven-Voice-and-Text-Based-Database-Query-Automation-System-for-College
+Here’s a An AI-Driven Voice and Text-Based Database Query Automation System for College enables users to retrieve data using simple voice or text commands. It uses AI and Natural Language Processing to convert queries into database commands, improving accessibility, reducing errors, and streamlining academic and administrative tasks efficiently.
